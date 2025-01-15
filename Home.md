@@ -1,1 +1,5 @@
-Welcome to the speleo-studio wiki!
+# Speleo Studio
+
+Welcome to the Speleo Studio wiki!
+
+- [Developer Guide](Development)
